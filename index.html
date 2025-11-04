@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌈 Weather App</h1>
+
+  <!-- Search Bar -->
+  <div>
+    <input type="text" id="city-input" placeholder="Enter city name..." />
+    <button onclick="searchCityWeather()">Search</button>
+  </div>
+
+  <!-- Loading -->
+  <div id="loading">🌦 Fetching weather...</div>
+
+  <!-- Weather Content -->
+  <div id="weather-content">
+    <h2 id="location"></h2>
+    <p id="temperature"></p>
+    <p><strong>Condition:</strong> <span id="weather-desc"></span></p>
+    <p><strong>Feels Like:</strong> <span id="feels-like"></span></p>
+    <p><strong>Humidity:</strong> <span id="humidity"></span></p>
+    <p><strong>Wind Speed:</strong> <span id="wind-speed"></span></p>
+  </div>
+
+  <!-- Error Message -->
+  <div id="error-container">
+    <p id="error-message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, white, #8c9ff4);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#loading {
+  display: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#weather-content {
+  display: none;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+  max-width: 400px;
+  width: 100%;
+  color: #fff;
+}
+
+#error-container {
+  display: none;
+  background: rgba(255, 0, 0, 0.2);
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 20px;
+  max-width: 400px;
+  width: 100%;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  margin-right: 5px;
+  width: 200px;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  background: #ff7eb3;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background: #ff4d6d;
+}
+
+p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+#temperature {
+  font-size: 32px;
+  font-weight: bold;
+}
